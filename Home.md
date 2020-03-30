@@ -5,19 +5,19 @@ Process RADseq/RRLseq data through a Stacks 2 pipeline.
 This script assumes you already have Stacks 2 functioning with all of its dependencies.
 
 **Usage** (order is important):  
-        RRLpipe [command] [arguments]
+        `RRLpipe [command] [arguments]`
 
 Commands:       
-                demult                  (not yet functional)
-                workflow
-                configure
-                configure_setting       (not yet functional)
-                print_config
-                help
+`                demult                  (not yet functional)`
+                `workflow`
+                `configure`
+                `configure_setting       (not yet functional)`
+                `print_config`
+                `help`
 
-        Arguments:
-                workflow        <databasename> <reference>              
-                demult          <mapping_file> <index_read> <read1> <read2>
+        `Arguments:`
+                `workflow        <databasename> <reference>              `
+                `demult          <mapping_file> <index_read> <read1> <read2>`
 
         <databasename> should NOT include "_radtags" suffix
 
