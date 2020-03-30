@@ -32,9 +32,9 @@ specify "denovo" for denovo analysis
 
 Mapping file must be in the following format:  
 WellPosition  | SampleID    |    IndexSequence  | Rep  |   PopulationID
--------------------------------------------------------------------------
-A1      Sample1.1       TTCATCCGTAACGGGA        1       Pop1
-B1      Sample2.1       TTCATCCGGTACCTCA        1       Pop1
+--------------|-------------|-------------------|------|-----------------
+A1   |   Sample1.1   |    TTCATCCGTAACGGGA    |    1   |    Pop1
+B1   |   Sample2.1   |    TTCATCCGGTACCTCA    |    1   |    Pop1
 
 Additional metadata categories can be added subsequent to the PopulationID field.
 
