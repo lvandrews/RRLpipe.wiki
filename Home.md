@@ -7,7 +7,7 @@ This script assumes you already have Stacks 2 functioning with all of its depend
 **Usage** (order is important):  
         RRLpipe [command] [arguments]
 
-        Commands:       
+Commands:       
                 demult                  (not yet functional)
                 workflow
                 configure
