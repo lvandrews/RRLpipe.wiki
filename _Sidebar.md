@@ -1,2 +1,2 @@
 [RRLpipe](https://github.com/lvandrews/RRLpipe/wiki/RRLpipe)  
-RRLpipe demult  
+[RRLpipe demult](https://github.com/lvandrews/RRLpipe/wiki/RRLpipe-demult)
