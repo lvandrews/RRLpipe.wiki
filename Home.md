@@ -5,7 +5,7 @@ Process RADseq/RRLseq data through a Stacks 2 pipeline.
 This script assumes you already have Stacks 2 functioning with all of its dependencies.
 
 **Usage** (order is important):  
-  RRLpipe [command] [arguments]
+        RRLpipe [command] [arguments]
 
         Commands:       
                 demult                  (not yet functional)
